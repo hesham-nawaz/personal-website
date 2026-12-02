@@ -944,6 +944,13 @@
   "tmdb_id": 146015,
   "year": 2013
  },
+ "https://boxd.it/5H8G": {
+  "checked": "2026-12-02",
+  "poster_path": "/q0itEsso2drJXqH9kfdidxIT5dF.jpg",
+  "title": "Blue Ruin",
+  "tmdb_id": 188166,
+  "year": 2013
+ },
  "https://boxd.it/5uE": {
   "checked": "2026-10-11",
   "poster_path": "/4q7CAw4lC5T12u9d2Zn9t7MuMww.jpg",
@@ -971,6 +978,13 @@
   "title": "Carol",
   "tmdb_id": 258480,
   "year": 2015
+ },
+ "https://boxd.it/CyUM": {
+  "checked": "2026-12-02",
+  "poster_path": null,
+  "title": "Hundreds of Beavers",
+  "tmdb_id": null,
+  "year": 2022
  },
  "https://boxd.it/G55S": {
   "checked": "2026-10-11",
