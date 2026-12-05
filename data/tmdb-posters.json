@@ -1063,6 +1063,13 @@
   "tmdb_id": 1286656,
   "year": 2026
  },
+ "https://boxd.it/NzPA": {
+  "checked": "2026-12-05",
+  "poster_path": "/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
+  "title": "Josephine",
+  "tmdb_id": 1299329,
+  "year": 2026
+ },
  "https://boxd.it/QX5s": {
   "checked": "2026-10-11",
   "poster_path": "/51VDtNQFuD2I86hrT4ekytg9Dq3.jpg",
@@ -1329,6 +1336,13 @@
   "tmdb_id": 804370,
   "year": 2025
  },
+ "https://boxd.it/w1Nc": {
+  "checked": "2026-12-05",
+  "poster_path": "/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
+  "title": "Minotaur",
+  "tmdb_id": 848700,
+  "year": 2026
+ },
  "https://boxd.it/xG0M": {
   "checked": "2026-10-14",
   "poster_path": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
@@ -1342,5 +1356,12 @@
   "title": "All We Imagine as Light",
   "tmdb_id": 927547,
   "year": 2024
+ },
+ "https://boxd.it/zs0M": {
+  "checked": "2026-12-05",
+  "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+  "title": "Ray Gunn",
+  "tmdb_id": 940009,
+  "year": 2026
  }
 }
