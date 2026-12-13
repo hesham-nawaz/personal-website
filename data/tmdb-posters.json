@@ -216,6 +216,13 @@
   "tmdb_id": 11159,
   "year": 1996
  },
+ "https://boxd.it/1V9A": {
+  "checked": "2026-12-12",
+  "poster_path": "/pO9YMLSmj3essVSWSGygjGxX6Kw.jpg",
+  "title": "Sleeping Beauty",
+  "tmdb_id": 10882,
+  "year": 1959
+ },
  "https://boxd.it/1VhO": {
   "checked": "2026-10-11",
   "poster_path": "/ljeTWR2kowGXijMc8LMuy72ULM3.jpg",
@@ -342,6 +349,13 @@
   "tmdb_id": 9323,
   "year": 1995
  },
+ "https://boxd.it/1YhW": {
+  "checked": "2026-12-12",
+  "poster_path": "/vkhEaWAv5j3qgrOGp3BgMeiYPKj.jpg",
+  "title": "Last Action Hero",
+  "tmdb_id": 9593,
+  "year": 1993
+ },
  "https://boxd.it/1ZHQ": {
   "checked": "2026-11-27",
   "poster_path": "/1WZbbPApEivA421gCOluuzMMKCk.jpg",
@@ -405,12 +419,26 @@
   "tmdb_id": 27324,
   "year": 2001
  },
+ "https://boxd.it/1sBA": {
+  "checked": "2026-12-12",
+  "poster_path": "/4kIXsE4SwUjO0eUqpolsHNO5GLH.jpg",
+  "title": "Mishima: A Life in Four Chapters",
+  "tmdb_id": 27064,
+  "year": 1985
+ },
  "https://boxd.it/1tZy": {
   "checked": "2026-10-11",
   "poster_path": "/8HhCyxxzoUqEBmVGK25Jq69LhVo.jpg",
   "title": "Maurice",
   "tmdb_id": 26371,
   "year": 1987
+ },
+ "https://boxd.it/20cE": {
+  "checked": "2026-12-12",
+  "poster_path": "/nLJjFRqIJAK8qz0OKYnpKCblZNK.jpg",
+  "title": "The Conformist",
+  "tmdb_id": 8416,
+  "year": 1970
  },
  "https://boxd.it/2192": {
   "checked": "2026-11-10",
@@ -628,6 +656,13 @@
   "title": "Godzilla",
   "tmdb_id": 1678,
   "year": 1954
+ },
+ "https://boxd.it/28lk": {
+  "checked": "2026-12-12",
+  "poster_path": "/yVl7zidse4KiWtGMqHFtZCx4X3N.jpg",
+  "title": "The Hunt for Red October",
+  "tmdb_id": 1669,
+  "year": 1990
  },
  "https://boxd.it/28uQ": {
   "checked": "2026-10-21",
@@ -895,6 +930,13 @@
   "tmdb_id": 348,
   "year": 1979
  },
+ "https://boxd.it/2awa": {
+  "checked": "2026-12-12",
+  "poster_path": "/jKBjeXM7iBBV9UkUcOXx3m7FSHY.jpg",
+  "title": "Batman Returns",
+  "tmdb_id": 364,
+  "year": 1992
+ },
  "https://boxd.it/2ayq": {
   "checked": "2026-10-11",
   "poster_path": "/ktejUHCo6c8DekpOtR3uSb6oDXr.jpg",
@@ -936,6 +978,13 @@
   "title": "O Brother, Where Art Thou?",
   "tmdb_id": 134,
   "year": 2000
+ },
+ "https://boxd.it/2b42": {
+  "checked": "2026-12-12",
+  "poster_path": "/7lWFVDYyeft9WbglHGEBUl9OLFu.jpg",
+  "title": "Gimme Shelter",
+  "tmdb_id": 132,
+  "year": 1970
  },
  "https://boxd.it/2b7g": {
   "checked": "2026-11-14",
@@ -1049,6 +1098,13 @@
   "tmdb_id": 258480,
   "year": 2015
  },
+ "https://boxd.it/7Ub8": {
+  "checked": "2026-12-12",
+  "poster_path": "/dwmHSBBiu2ow271zrQ33rPKZDSC.jpg",
+  "title": "Leviathan",
+  "tmdb_id": 265180,
+  "year": 2014
+ },
  "https://boxd.it/CyUM": {
   "checked": "2026-12-02",
   "poster_path": null,
@@ -1160,6 +1216,13 @@
   "title": "Fjord",
   "tmdb_id": 1401459,
   "year": 2026
+ },
+ "https://boxd.it/Ru8": {
+  "checked": "2026-12-12",
+  "poster_path": "/zhj8YPQKuRev5N3KoHacsPnF4mB.jpg",
+  "title": "Animal Kingdom",
+  "tmdb_id": 44629,
+  "year": 2010
  },
  "https://boxd.it/Rw9k": {
   "checked": "2026-11-30",
