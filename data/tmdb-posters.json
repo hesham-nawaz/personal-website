@@ -111,6 +111,13 @@
   "tmdb_id": 13891,
   "year": 1996
  },
+ "https://boxd.it/1Pqq": {
+  "checked": "2026-12-15",
+  "poster_path": "/qkYBCMN26SxkQww4gLxUXQm5vr4.jpg",
+  "title": "Best in Show",
+  "tmdb_id": 13785,
+  "year": 2000
+ },
  "https://boxd.it/1Qg2": {
   "checked": "2026-11-27",
   "poster_path": "/sPC66btzQlzuRdPKiSDYZ5Hvxgc.jpg",
@@ -223,6 +230,13 @@
   "tmdb_id": 10882,
   "year": 1959
  },
+ "https://boxd.it/1Vd8": {
+  "checked": "2026-12-15",
+  "poster_path": "/7ExUSN9s9gX9bhVM17zDLEizano.jpg",
+  "title": "Steel Magnolias",
+  "tmdb_id": 10860,
+  "year": 1989
+ },
  "https://boxd.it/1VhO": {
   "checked": "2026-10-11",
   "poster_path": "/ljeTWR2kowGXijMc8LMuy72ULM3.jpg",
@@ -264,6 +278,13 @@
   "title": "Castle in the Sky",
   "tmdb_id": 10515,
   "year": 1986
+ },
+ "https://boxd.it/1W7A": {
+  "checked": "2026-12-15",
+  "poster_path": "/6WTiOCfDPP8XV4jqfloiVWf7KHq.jpg",
+  "title": "Perfect Blue",
+  "tmdb_id": 10494,
+  "year": 1997
  },
  "https://boxd.it/1WYO": {
   "checked": "2026-10-11",
@@ -727,12 +748,26 @@
   "tmdb_id": 786,
   "year": 2000
  },
+ "https://boxd.it/29Du": {
+  "checked": "2026-12-15",
+  "poster_path": "/eSKr5Fl1MEC7zpAXaLWBWSBjgJq.jpg",
+  "title": "Gattaca",
+  "tmdb_id": 782,
+  "year": 1997
+ },
  "https://boxd.it/29HG": {
   "checked": "2026-10-11",
   "poster_path": "/5m9njnidjR0syG2gpVPVgcEMB2X.jpg",
   "title": "Fantasia",
   "tmdb_id": 756,
   "year": 1940
+ },
+ "https://boxd.it/29I0": {
+  "checked": "2026-12-15",
+  "poster_path": "/69Xzn8UdPbVnmqSChKz2RTpoNfB.jpg",
+  "title": "Face/Off",
+  "tmdb_id": 754,
+  "year": 1997
  },
  "https://boxd.it/29Kq": {
   "checked": "2026-10-27",
@@ -1187,6 +1222,13 @@
   "poster_path": "/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
   "title": "Josephine",
   "tmdb_id": 1299329,
+  "year": 2026
+ },
+ "https://boxd.it/QL3Y": {
+  "checked": "2026-12-15",
+  "poster_path": "/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
+  "title": "Tender Loving Care",
+  "tmdb_id": 1370191,
   "year": 2026
  },
  "https://boxd.it/QX5s": {
