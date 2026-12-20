@@ -83,6 +83,13 @@
   "tmdb_id": 14412,
   "year": 1981
  },
+ "https://boxd.it/1Oqk": {
+  "checked": "2026-12-20",
+  "poster_path": null,
+  "title": "Female Trouble",
+  "tmdb_id": null,
+  "year": 1974
+ },
  "https://boxd.it/1P1U": {
   "checked": "2026-10-27",
   "poster_path": "/2K7CFH0AIHnGrA4yQjPCoIB5CmQ.jpg",
@@ -916,6 +923,13 @@
   "tmdb_id": 548,
   "year": 1950
  },
+ "https://boxd.it/2aAG": {
+  "checked": "2026-12-20",
+  "poster_path": "/hCHVDbo6XJGj3r2i4hVjKhE0GKF.jpg",
+  "title": "Mystic River",
+  "tmdb_id": 322,
+  "year": 2003
+ },
  "https://boxd.it/2aCM": {
   "checked": "2026-10-25",
   "poster_path": "/2LRzNq41yrY8EjCnD1S8sCCPvKk.jpg",
@@ -1272,6 +1286,13 @@
   "title": "Bad Apples",
   "tmdb_id": 1198654,
   "year": 2025
+ },
+ "https://boxd.it/K5fQ": {
+  "checked": "2026-12-20",
+  "poster_path": "/qaj6qrQOHHW7mm914ML32v7UcY.jpg",
+  "title": "Porcelain War",
+  "tmdb_id": 1214527,
+  "year": 2024
  },
  "https://boxd.it/L9GS": {
   "checked": "2026-12-18",
