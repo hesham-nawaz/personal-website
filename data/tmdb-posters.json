@@ -489,6 +489,13 @@
   "tmdb_id": 25188,
   "year": 1971
  },
+ "https://boxd.it/20ZQ": {
+  "checked": "2026-12-23",
+  "poster_path": "/8tT1rqlsTguyfUBMrbHR9cv1rxM.jpg",
+  "title": "Carrie",
+  "tmdb_id": 7340,
+  "year": 1976
+ },
  "https://boxd.it/20cE": {
   "checked": "2026-12-12",
   "poster_path": "/nLJjFRqIJAK8qz0OKYnpKCblZNK.jpg",
@@ -1182,6 +1189,13 @@
   "tmdb_id": 146015,
   "year": 2013
  },
+ "https://boxd.it/4Ota": {
+  "checked": "2026-12-23",
+  "poster_path": "/oeT9rwfCBayxgVoUn1yZGmkZlUq.jpg",
+  "title": "The Congress",
+  "tmdb_id": 152795,
+  "year": 2013
+ },
  "https://boxd.it/5H8G": {
   "checked": "2026-12-02",
   "poster_path": "/q0itEsso2drJXqH9kfdidxIT5dF.jpg",
@@ -1223,6 +1237,13 @@
   "title": "Leviathan",
   "tmdb_id": 265180,
   "year": 2014
+ },
+ "https://boxd.it/B1hA": {
+  "checked": "2026-12-23",
+  "poster_path": "/okVwls2laPGOsLKKhXQCEiTBwpw.jpg",
+  "title": "The Promised Land",
+  "tmdb_id": 980026,
+  "year": 2023
  },
  "https://boxd.it/CyUM": {
   "checked": "2026-12-02",
